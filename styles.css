@@ -1,0 +1,50 @@
+body {
+    font-family: "Archivo","Google Sans Code", 'Times New Roman', Times, serif;
+}
+
+#container{
+    width: 1200px;
+    margin: 0px auto;
+}
+
+body{
+    background: rgb(238, 237, 237);
+}
+
+li{
+    line-height: 24px;
+}
+
+.name {
+    color: #6A0B29;
+    padding: 80px;
+    text-align: center;
+    line-height: 10px;
+    margin: 0;
+}
+
+#content{
+    float: left;
+    width: calc(70% - 40px);
+    padding: 20px;
+
+    h2{
+        color: #6A0B29;
+    }
+}
+
+aside{
+    background: #6A0B29;
+    color: rgb(252, 252, 252);
+    float:left;
+    width: calc(30% - 40px);
+    padding: 20px;
+}
+
+.foto_cv{
+    display: flex;
+    align-items: center; 
+    margin: 0 auto;
+    width: 200px;   
+    height: auto;
+}
